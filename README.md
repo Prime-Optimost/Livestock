@@ -1,6 +1,6 @@
 # The Golden Shield Ranch
 
-This repository contains the public website for The Golden Shield Ranch, a livestock farm based in Santasi, Kumasi, Ghana. The project is a static marketing and sales site for live goats, live sheep, breeding stock, and organic manure, with a simple customer journey for quotes and order requests.
+This repository contains the public website for The Golden Shield Ranch, a livestock farm based in Ahwerewam, near Adugyama, Ghana. The project is a static marketing and sales site for live goats, live sheep, breeding stock, and organic manure, with a simple customer journey for quotes and order requests.
 
 ## Overview
 
@@ -50,7 +50,7 @@ http://localhost:8000
 ## Business information
 
 - Owner: Abraham Boakye
-- Location: Santasi, Kumasi, Ghana
+- Location: Ahwerewam, near Adugyama, Ghana
 - Phone: +233 24 346 8825
 - Alternate phone: +233 53 872 8899
 - Email: thegoldenshieldranch@gmail.com
